@@ -1,77 +1,186 @@
-Owner-Managed Business Tax Planning LabA practical tax planning, scenario modelling, and tax technology validation projectAuthor: Chaitanya Yarlagadda, EA
-Status: In Progress
-Tax Year: 2026
-Data: Fictional and synthetic only
-Purpose: Independent portfolio and interview preparation project⸻1. Project OverviewThe Owner-Managed Business Tax Planning Lab is an independent, hands-on project designed to demonstrate how tax rules, financial information, and analytical modelling can support tax planning decisions for owner-managed businesses.The project follows a simulated tax planning engagement from initial client intake through scenario analysis, research documentation, recommendation development, implementation tracking, and tax software validation.The central objective is to build a structured and traceable workflow that connects tax research with numerical projections and practical business decisions.This is a portfolio simulation, not a professional client engagement. No actual taxpayer information or client tax returns are used.2. Business ScenarioThe project begins with a fictional, wholly owned S corporation.Initial modelling assumptions:* Business profit before owner compensation and employer payroll taxes: $150,000
-* Shareholder ownership: 100%
-* Shareholder: Full-time working owner
-* Filing status: Single
-* Retirement contributions: Excluded from the initial model
-* Scenarios: $60,000 and $80,000 shareholder W-2 compensationThe initial exercise evaluates how changing shareholder compensation affects:* Employee and employer payroll taxes
+# Owner-Managed Business Tax Planning Lab
+
+*A practical tax planning, scenario modelling, and tax technology validation project*
+
+- **Author:** Chaitanya Yarlagadda, EA
+- **Status:** In Progress
+- **Tax Year:** 2026
+- **Data:** Fictional and synthetic only
+- **Purpose:** Independent portfolio and interview preparation project
+
+---
+
+## 1. Project Overview
+
+The **Owner-Managed Business Tax Planning Lab** is an independent, hands-on project designed to demonstrate how tax rules, financial information, and analytical modelling can support tax planning decisions for owner-managed businesses.
+
+The project follows a simulated tax planning engagement from initial client intake through scenario analysis, research documentation, recommendation development, implementation tracking, and tax software validation.
+
+The central objective is to build a structured and traceable workflow that connects tax research with numerical projections and practical business decisions.
+
+> *This is a portfolio simulation, not a professional client engagement. No actual taxpayer information or client tax returns are used.*
+
+---
+
+## 2. Business Scenario
+
+The project begins with a fictional, wholly owned S corporation.
+
+**Initial modelling assumptions:**
+* **Business profit before owner compensation and employer payroll taxes:** $150,000
+* **Shareholder ownership:** 100%
+* **Shareholder:** Full-time working owner
+* **Filing status:** Single
+* **Retirement contributions:** Excluded from the initial model
+* **Scenarios:** $60,000 and $80,000 shareholder W-2 compensation
+
+**The initial exercise evaluates how changing shareholder compensation affects:**
+* Employee and employer payroll taxes
 * S corporation ordinary business income
 * Shareholder Schedule K-1 income
 * Potential Section 199A qualified business income deduction
 * Estimated federal income tax
-* Combined owner and entity tax costsCompensation amounts are modelling assumptions only. They are not conclusions about reasonable compensation.3. Project Objectives1. Develop structured tax projection models.
+* Combined owner and entity tax costs
+
+*Compensation amounts are modelling assumptions only. They are not conclusions about reasonable compensation.*
+
+---
+
+## 3. Project Objectives
+
+1. Develop structured tax projection models.
 2. Compare current and alternative business tax scenarios.
 3. Identify missing information and documentation requirements.
 4. Research relevant Internal Revenue Code provisions and Treasury Regulations.
 5. Document tax assumptions, limitations, and calculation methodology.
 6. Translate tax rules into testable calculation requirements.
 7. Validate model outputs against independent calculations.
-8. Present findings in a clear, reviewable planning report.4. WorkstreamsA. Client Intake and Documentation* Create a fictional business profile.
+8. Present findings in a clear, reviewable planning report.
+
+---
+
+## 4. Workstreams
+
+### A. Client Intake and Documentation
+* Create a fictional business profile.
 * Develop an initial client questionnaire.
 * Prepare a tax document checklist.
 * Identify missing information and follow-up questions.
-* Maintain an assumptions and information-gap log.B. Tax ResearchResearch relevant provisions, including:* IRC §162 – Trade or business expenses
-* IRC §199A – Qualified business income deduction
-* IRC §179 – Election to expense certain property
-* IRC §168 – Depreciation
-* IRC §1366 – Pass-through items
-* IRC §1367 – Stock basis adjustments
-* IRC §1368 – Distributions
-* IRC §1401 – Self-employment taxResearch notes will distinguish statutory authority, Treasury Regulations, IRS guidance, and assumptions used in the model.C. Scenario ModellingBuild spreadsheet-based projections covering:* Shareholder compensation alternatives
+* Maintain an assumptions and information-gap log.
+
+### B. Tax Research
+Research relevant provisions, including:
+* **IRC §162** – Trade or business expenses
+* **IRC §199A** – Qualified business income deduction
+* **IRC §179** – Election to expense certain property
+* **IRC §168** – Depreciation
+* **IRC §1366** – Pass-through items
+* **IRC §1367** – Stock basis adjustments
+* **IRC §1368** – Distributions
+* **IRC §1401** – Self-employment tax
+
+Research notes will distinguish statutory authority, Treasury Regulations, IRS guidance, and assumptions used in the model.
+
+### C. Scenario Modelling
+Build spreadsheet-based projections covering:
+* Shareholder compensation alternatives
 * Payroll tax calculations
 * S corporation ordinary business income
 * K-1 income flow-through
 * QBI deduction assumptions
 * Federal income tax estimates
-* Comparative tax outcomesFuture extensions will include entity structure, depreciation, and retirement planning scenarios.D. Tax Planning ReportPrepare a simulated planning report containing:* Business and taxpayer overview
+* Comparative tax outcomes
+
+Future extensions will include entity structure, depreciation, and retirement planning scenarios.
+
+### D. Tax Planning Report
+Prepare a simulated planning report containing:
+* Business and taxpayer overview
 * Current-position assumptions
 * Alternative scenarios
 * Estimated tax consequences
 * Potential benefits and trade-offs
 * Information gaps
 * Risks and limitations
-* Recommended next steps for further reviewE. Implementation TrackingDevelop a tracker to document:* Proposed planning action
+* Recommended next steps for further review
+
+### E. Implementation Tracking
+Develop a tracker to document:
+* Proposed planning action
 * Supporting information required
 * Responsible person
 * Target date
 * Current status
-* Completion evidenceF. Tax Technology and QATranslate tax calculations into testable requirements.The QA workstream will include:* Calculation test cases
+* Completion evidence
+
+### F. Tax Technology and QA
+Translate tax calculations into testable requirements.
+
+The QA workstream will include:
+* Calculation test cases
 * Expected results
 * Independent hand calculations
 * Input validation checks
 * Defect documentation
 * Regression testing
-* Model-to-software comparison5. Planned DeliverablesDeliverable	Status
-Fictional client profile	Planned
-Client intake questionnaire	Planned
-Missing-document tracker	Planned
-S-Corp compensation model	In progress
-Tax research and assumptions log	Planned
-Tax strategy report	Planned
-Client communication pack	Planned
-Implementation tracker	Planned
-Tax software QA test suite	Planned
-Final project presentation	Planned6. Methodology and Quality ControlsEvery model will follow a consistent workflow:1. Identify the relevant facts.
+* Model-to-software comparison
+
+---
+
+## 5. Planned Deliverables
+
+| Deliverable | Status |
+| :--- | :--- |
+| Fictional client profile | Planned |
+| Client intake questionnaire | Planned |
+| Missing-document tracker | Planned |
+| S-Corp compensation model | In progress |
+| Tax research and assumptions log | Planned |
+| Tax strategy report | Planned |
+| Client communication pack | Planned |
+| Implementation tracker | Planned |
+| Tax software QA test suite | Planned |
+| Final project presentation | Planned |
+
+---
+
+## 6. Methodology and Quality Controls
+
+Every model will follow a consistent workflow:
+
+1. Identify the relevant facts.
 2. Separate confirmed information from assumptions.
 3. Identify applicable tax authority.
 4. Define calculation requirements.
 5. Calculate expected results independently.
 6. Validate formulas and outputs.
 7. Document exceptions and limitations.
-8. Present findings for review.The project emphasizes accuracy, traceability, reproducibility, and clear communication.7. Tools and TechnologiesPlanned tools:* Microsoft Excel / Google Sheets – Scenario modelling
-* Python – Calculation validation and automated checks
-* GitHub – Version control and documentation
-* Tax research resources – Statutes, regulations, IRS forms, and instructions8. Professional Scope and DisclaimerThis project is independently developed for educational, analytical, and portfolio purposes.All business profiles, taxpayer information, and financial figures are fictional or synthetic.The project does not represent paid tax preparation, professional tax planning, or work performed for an actual client.Tax calculations are preliminary estimates based on stated assumptions. They are not individualized tax advice or filing recommendations. Applicable tax law and source authority will be verified as the project develops.⸻Project Theme: Turning tax rules into documented, testable, and explainable planning decisions.
+8. Present findings for review.
+
+The project emphasizes accuracy, traceability, reproducibility, and clear communication.
+
+---
+
+## 7. Tools and Technologies
+
+**Planned tools:**
+* **Microsoft Excel / Google Sheets** – Scenario modelling
+* **Python** – Calculation validation and automated checks
+* **GitHub** – Version control and documentation
+* **Tax research resources** – Statutes, regulations, IRS forms, and instructions
+
+---
+
+## 8. Professional Scope and Disclaimer
+
+This project is independently developed for educational, analytical, and portfolio purposes.
+
+All business profiles, taxpayer information, and financial figures are fictional or synthetic.
+
+The project does not represent paid tax preparation, professional tax planning, or work performed for an actual client.
+
+Tax calculations are preliminary estimates based on stated assumptions. They are not individualized tax advice or filing recommendations. Applicable tax law and source authority will be verified as the project develops.
+
+---
+
+**Project Theme:** *Turning tax rules into documented, testable, and explainable planning decisions.*
