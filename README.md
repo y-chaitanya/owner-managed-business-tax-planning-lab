@@ -147,7 +147,29 @@ The QA workstream will include:
 
 ---
 
-## 6. Methodology and Quality Controls
+## Repository Structure
+
+```text
+owner-managed-business-tax-planning-lab/
+├── README.md                                      # Executive overview, scope & methodology
+├── 01_intake/
+│   ├── alex_business_profile.md                   # Fictional consulting profile & baseline facts
+│   └── client_intake_checklist.md                 # Missing documents & follow-up questions
+├── 02_research/
+│   ├── authority_and_assumptions_log.md           # IRC §§ 1401, 162, 199A, 179, 168, 1366–1368 & 2026 inputs
+│   └── reasonable_compensation_analysis.md        # Duties, time, comparable pay & missing facts
+├── 03_model/
+│   └── Alex_2026_Tax_Planning_Model.xlsx          # Multi-tab scenario & projection workbook
+├── 04_report/
+│   ├── tax_planning_executive_report.md           # Client-ready summary, trade-offs & risks
+│   └── quarterly_implementation_tracker.md        # Q1–Q4 action items, deadlines & evidence
+└── 05_qa/
+    ├── test_cases_and_expected_results.md         # Boundary & edge-case QA test suite
+    └── validate_model.py                          # Python script independently verifying Excel outputs
+```
+
+
+## 7. Methodology and Quality Controls
 
 Every model will follow a consistent workflow:
 
@@ -164,7 +186,7 @@ The project emphasizes accuracy, traceability, reproducibility, and clear commun
 
 ---
 
-## 7. Tools and Technologies
+## 8. Tools and Technologies
 
 **Planned tools:**
 * **Microsoft Excel / Google Sheets** – Scenario modelling
@@ -174,7 +196,7 @@ The project emphasizes accuracy, traceability, reproducibility, and clear commun
 
 ---
 
-## 8. Professional Scope and Disclaimer
+## 9. Professional Scope and Disclaimer
 
 This project is independently developed for educational, analytical, and portfolio purposes.
 
