@@ -24,7 +24,7 @@ The central objective is to build a structured and traceable workflow that conne
 
 ## 2. Business Scenario
 
-The project begins with a fictional, wholly owned S corporation.
+The project begins with a fictional, owner-managed consulting business evaluated first as a **Sole Proprietorship (Schedule C baseline)** and compared against a wholly owned **S Corporation** under two shareholder compensation scenarios.
 
 **Initial modelling assumptions:**
 * **Business profit before owner compensation and employer payroll taxes:** $150,000
@@ -32,10 +32,13 @@ The project begins with a fictional, wholly owned S corporation.
 * **Shareholder:** Full-time working owner
 * **Filing status:** Single
 * **Retirement contributions:** Excluded from the initial model
-* **Scenarios:** $60,000 and $80,000 shareholder W-2 compensation
+* **Scenarios:**
+  1. **Baseline:** Sole Proprietorship (Schedule C / Self-Employment tax)
+  2. **S-Corp Scenario A:** $60,000 shareholder W-2 compensation
+  3. **S-Corp Scenario B:** $80,000 shareholder W-2 compensation
 
-**The initial exercise evaluates how changing shareholder compensation affects:**
-* Employee and employer payroll taxes
+**The initial exercise evaluates how entity choice and shareholder compensation affect:**
+* Self-employment tax vs. employee and employer payroll taxes
 * S corporation ordinary business income
 * Shareholder Schedule K-1 income
 * Potential Section 199A qualified business income deduction
