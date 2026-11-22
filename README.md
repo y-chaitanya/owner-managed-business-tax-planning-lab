@@ -147,7 +147,7 @@ The QA workstream will include:
 
 ---
 
-## Repository Structure
+## 6. Repository Structure
 
 ```text
 owner-managed-business-tax-planning-lab/
