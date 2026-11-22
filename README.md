@@ -3,7 +3,7 @@
 *A practical tax planning, scenario modelling, and tax technology validation project*
 
 - **Author:** Chaitanya Yarlagadda, EA
-- **Status:** In Progress
+- **Status:** Complete (Phase 1 Core Build)
 - **Tax Year:** 2026
 - **Data:** Fictional and synthetic only
 - **Purpose:** Independent portfolio and interview preparation project
@@ -24,26 +24,23 @@ The central objective is to build a structured and traceable workflow that conne
 
 ## 2. Business Scenario
 
-The project begins with a fictional, owner-managed consulting business evaluated first as a **Sole Proprietorship (Schedule C baseline)** and compared against a wholly owned **S Corporation** under two shareholder compensation scenarios.
+The project evaluates a fictional, owner-managed consulting business (**Rivera Consulting LLC**) first as a **Sole Proprietorship (Schedule C baseline)** and compares it against a wholly owned **S Corporation** under two shareholder compensation scenarios.
 
 **Initial modelling assumptions:**
-* **Business profit before owner compensation and employer payroll taxes:** $150,000
+* **Business profit before owner compensation and employer payroll taxes:** \$150,000
 * **Shareholder ownership:** 100%
 * **Shareholder:** Full-time working owner
 * **Filing status:** Single
 * **Retirement contributions:** Excluded from the initial model
 * **Scenarios:**
   1. **Baseline:** Sole Proprietorship (Schedule C / Self-Employment tax)
-  2. **S-Corp Scenario A:** $60,000 shareholder W-2 compensation
-  3. **S-Corp Scenario B:** $80,000 shareholder W-2 compensation
+  2. **S-Corp Scenario A:** \$60,000 shareholder W-2 compensation
+  3. **S-Corp Scenario B:** \$80,000 shareholder W-2 compensation
 
-**The initial exercise evaluates how entity choice and shareholder compensation affect:**
-* Self-employment tax vs. employee and employer payroll taxes
-* S corporation ordinary business income
-* Shareholder Schedule K-1 income
-* Potential Section 199A qualified business income deduction
-* Estimated federal income tax
-* Combined owner and entity tax costs
+**Key Analytical Summary (2026 Federal Baseline):**
+* **Sole Proprietor Baseline:** \$21,194.33 SE tax | \$27,880.57 QBI deduction | **\$37,115.63** combined federal tax.
+* **S-Corp Scenario A (\$60,000 W-2):** \$9,180.00 FICA | \$17,082.00 QBI deduction | **\$28,798.66** combined federal tax (**+\$5,816.97** net savings after \$2,500 est. compliance cost).
+* **S-Corp Scenario B (\$80,000 W-2):** \$12,240.00 FICA | \$12,776.00 QBI deduction | **\$32,469.38** combined federal tax (**+\$2,146.25** net savings after \$2,500 est. compliance cost).
 
 *Compensation amounts are modelling assumptions only. They are not conclusions about reasonable compensation.*
 
@@ -65,85 +62,49 @@ The project begins with a fictional, owner-managed consulting business evaluated
 ## 4. Workstreams
 
 ### A. Client Intake and Documentation
-* Create a fictional business profile.
-* Develop an initial client questionnaire.
-* Prepare a tax document checklist.
+* Create a fictional business profile (`01_intake/alex_business_profile.md`).
+* Develop an initial client questionnaire and document checklist (`01_intake/client_intake_checklist.md`).
 * Identify missing information and follow-up questions.
-* Maintain an assumptions and information-gap log.
 
 ### B. Tax Research
 Research relevant provisions, including:
-* **IRC §162** – Trade or business expenses
+* **IRC §162** – Trade or business expenses & reasonable compensation
 * **IRC §199A** – Qualified business income deduction
 * **IRC §179** – Election to expense certain property
 * **IRC §168** – Depreciation
-* **IRC §1366** – Pass-through items
-* **IRC §1367** – Stock basis adjustments
-* **IRC §1368** – Distributions
-* **IRC §1401** – Self-employment tax
+* **IRC §§ 1366–1368** – S-Corporation pass-through items, stock basis, and distributions
+* **IRC §1401 & §164(f)** – Self-employment tax and 50% above-the-line deduction
 
-Research notes will distinguish statutory authority, Treasury Regulations, IRS guidance, and assumptions used in the model.
+Research notes (`02_research/`) distinguish statutory authority, Treasury Regulations, IRS guidance, and explicit model assumptions.
 
 ### C. Scenario Modelling
-Build spreadsheet-based projections covering:
-* Shareholder compensation alternatives
-* Payroll tax calculations
-* S corporation ordinary business income
-* K-1 income flow-through
-* QBI deduction assumptions
-* Federal income tax estimates
-* Comparative tax outcomes
+Multi-tab spreadsheet projection (`03_model/Alex_2026_Tax_Planning_Model.xlsx`) covering:
+* 2026 Single-filer inputs and progressive tax brackets
+* Schedule C Sole Proprietor baseline
+* S-Corporation \$60,000 vs. \$80,000 W-2 compensation sensitivity
+* Section 179 vs. 100% Bonus Depreciation (§168(k)) vs. 5-year MACRS comparison
 
-Future extensions will include entity structure, depreciation, and retirement planning scenarios.
+### D. Tax Planning Report & Implementation Tracking
+Simulated advisory report and Q1–Q4 execution tracker (`04_report/`) covering trade-offs, reasonable compensation risk, state conformity sensitivity, and completion evidence.
 
-### D. Tax Planning Report
-Prepare a simulated planning report containing:
-* Business and taxpayer overview
-* Current-position assumptions
-* Alternative scenarios
-* Estimated tax consequences
-* Potential benefits and trade-offs
-* Information gaps
-* Risks and limitations
-* Recommended next steps for further review
-
-### E. Implementation Tracking
-Develop a tracker to document:
-* Proposed planning action
-* Supporting information required
-* Responsible person
-* Target date
-* Current status
-* Completion evidence
-
-### F. Tax Technology and QA
-Translate tax calculations into testable requirements.
-
-The QA workstream will include:
-* Calculation test cases
-* Expected results
-* Independent hand calculations
-* Input validation checks
-* Defect documentation
-* Regression testing
-* Model-to-software comparison
+### E. Tax Technology and QA
+Automated validation suite (`05_qa/`) translating tax rules into boundary test cases (`test_cases_and_expected_results.md`) and an independent Python verification script (`validate_model.py`).
 
 ---
 
-## 5. Planned Deliverables
+## 5. Deliverables Status
 
-| Deliverable | Status |
-| :--- | :--- |
-| Fictional client profile | Planned |
-| Client intake questionnaire | Planned |
-| Missing-document tracker | Planned |
-| S-Corp compensation model | In progress |
-| Tax research and assumptions log | Planned |
-| Tax strategy report | Planned |
-| Client communication pack | Planned |
-| Implementation tracker | Planned |
-| Tax software QA test suite | Planned |
-| Final project presentation | Planned |
+| Deliverable | Repository Location | Status |
+| :--- | :--- | :--- |
+| Fictional client profile | `01_intake/alex_business_profile.md` | **Complete** |
+| Client intake checklist & follow-up questions | `01_intake/client_intake_checklist.md` | **Complete** |
+| Primary tax authority & assumptions log | `02_research/authority_and_assumptions_log.md` | **Complete** |
+| S-Corp reasonable compensation analysis | `02_research/reasonable_compensation_analysis.md` | **Complete** |
+| 4-tab 2026 tax planning & depreciation model | `03_model/Alex_2026_Tax_Planning_Model.xlsx` | **Complete** |
+| Executive tax planning report | `04_report/tax_planning_executive_report.md` | **Complete** |
+| Q1–Q4 implementation tracker | `04_report/quarterly_implementation_tracker.md` | **Complete** |
+| QA test cases & AI error log | `05_qa/test_cases_and_expected_results.md` | **Complete** |
+| Independent Python QA validation script | `05_qa/validate_model.py` | **Complete** |
 
 ---
 
@@ -168,10 +129,11 @@ owner-managed-business-tax-planning-lab/
     └── validate_model.py                          # Python script independently verifying Excel outputs
 ```
 
+---
 
 ## 7. Methodology and Quality Controls
 
-Every model will follow a consistent workflow:
+Every model follows a consistent 8-step workflow:
 
 1. Identify the relevant facts.
 2. Separate confirmed information from assumptions.
@@ -182,17 +144,14 @@ Every model will follow a consistent workflow:
 7. Document exceptions and limitations.
 8. Present findings for review.
 
-The project emphasizes accuracy, traceability, reproducibility, and clear communication.
-
 ---
 
 ## 8. Tools and Technologies
 
-**Planned tools:**
-* **Microsoft Excel / Google Sheets** – Scenario modelling
-* **Python** – Calculation validation and automated checks
-* **GitHub** – Version control and documentation
-* **Tax research resources** – Statutes, regulations, IRS forms, and instructions
+* **Microsoft Excel / Google Sheets** – Multi-tab scenario modelling & formula validation
+* **Python** – Independent calculation verification (`validate_model.py`)
+* **GitHub** – Version control and structured workpaper documentation
+* **Primary Tax Authorities** – Internal Revenue Code, Treasury Regulations, Revenue Rulings, and IRS Forms/Instructions
 
 ---
 
@@ -204,8 +163,4 @@ All business profiles, taxpayer information, and financial figures are fictional
 
 The project does not represent paid tax preparation, professional tax planning, or work performed for an actual client.
 
-Tax calculations are preliminary estimates based on stated assumptions. They are not individualized tax advice or filing recommendations. Applicable tax law and source authority will be verified as the project develops.
-
----
-
-**Project Theme:** *Turning tax rules into documented, testable, and explainable planning decisions.*
+Tax calculations are preliminary estimates based on stated assumptions. They are not individualized tax advice or filing recommendations.
