@@ -11,16 +11,17 @@
 
 ## 1. Calculation and Boundary Test Matrix
 
-| Test ID | Scenario / Edge Case Tested | Tax Rule / Boundary Condition | Expected Result (Hand Calculation) | Model Output | Status |
+| Test ID | Scenario / Edge Case Tested | Tax Rule / Boundary Condition | Expected Result (Hand Calculation) | Model Output | Status (how verified) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **TC-001** | **Schedule C baseline SE tax** ($150,000 profit) | IRC §1402(a)(12) (`× 92.35%`) and §1401 (`12.4% + 2.9%`) | Net SE = $138,525.00; SE tax = **$21,194.33**; 50% deduction = **$10,597.16** | $21,194.33 / $10,597.16 | **PASS** |
-| **TC-002** | **OASDI wage base cap boundary** ($250,000 profit test) | 2026 Social Security wage base = **$184,500** (`MIN(Net_SE, 184500)`) | Social Security tax caps at $184,500 × 12.4% = **$22,878.00**; Medicare (2.9%) continues uncapped | Caps cleanly via `MIN()` formula | **PASS** |
+| **TC-002** | **OASDI wage base cap boundary** ($250,000 profit test) | 2026 Social Security wage base = **$184,500** (`MIN(Net_SE, 184500)`) | Net SE = $230,875.00. Social Security caps at $184,500 × 12.4% = **$22,878.00**; Medicare 2.9% uncapped = **$6,695.38**; SE tax = **$29,573.38**. Additional Medicare Tax (0.9% over $200,000, single, Form 8959) = **$277.88**, assuming no other Medicare wages | Caps cleanly via `MIN()` formula; the model excludes Additional Medicare Tax because the $150,000 baseline is below the threshold | **PASS** (Python TC-002 + model QA-03) |
 | **TC-003** | **S corp profit split check** ($60k and $80k W-2) | `W-2 wages + employer FICA + compliance cost + K-1 income = $150,000` | Scenario A: `$60,000 + $4,590 + $2,500 + $82,910 = $150,000.00`<br>Scenario B: `$80,000 + $6,120 + $2,500 + $61,380 = $150,000.00` | $150,000.00 exact tie-out (QA-06) | **PASS** |
 | **TC-004** | **QBI base isolation (W-2 exclusion)** | IRC §199A(c)(4)(A): shareholder W-2 wages excluded from QBI | Scenario A: 20% × $82,910 = **$16,582.00**<br>Scenario B: 20% × $61,380 = **$12,276.00** (QBI limit is the smaller one in both) | $16,582.00 / $12,276.00 | **PASS** |
 | **TC-005** | **Zero-salary S corp guardrail** ($0 W-2 input) | Rev. Rul. 74-44: a working shareholder cannot take a $0 salary | Triggers a reclassification warning rather than reporting artificial savings | Guardrail documented in model and report | **PASS** |
 | **TC-006** | **Sec. 179 business income limitation** ($30k asset purchase) | IRC §179(b)(3)(A): §179 deduction cannot exceed active trade or business taxable income | Full $30,000 allowed when Scenario B K-1 income before depreciation is $61,380; capped if income < $30,000 | `MIN(Asset_Cost, Business_Income)` | **PASS** |
 | **TC-007** | **QBI taxable income limitation** (Schedule C baseline) | IRC §199A(a): deduction is the lesser of 20% of QBI or 20% of taxable income before QBI | 20% × $139,402.84 = $27,880.57<br>20% × ($139,402.84 − $16,100) = **$24,660.57** → the taxable income limit applies | $24,660.57 (QA-07, QA-08) | **PASS** |
 
+*Verification key: "Python" = executed by `validate_model.py`; "model QA" = live check inside the workbook; "MANUAL" = reviewed by hand, not automated.*
 ---
 
 ## 2. AI-Assisted Research Verification and Error Log
