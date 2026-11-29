@@ -59,6 +59,6 @@ Evaluating an **S corporation election (Form 2553)** under two illustrative W-2 
 
 ## 4. Recommended Next Steps for Supervising Strategist Review
 
-1. **Substantiate reasonable compensation:** Obtain Alex's weekly duty split and BLS metro-area wage benchmarks before finalizing a target W-2 salary between $70,000 and $85,000.
+1. **Substantiate reasonable compensation:** Evaluate compensation scenarios after obtaining Alex's duty and time records and comparable market compensation data (the IRS looks at the shareholder's services, responsibilities, time, and comparable pay). No final salary recommendation is made at this stage.
 2. **Confirm state nexus and election window:** Verify the state of formation and operation, and confirm the timing for a **Form 2553** election (late-election relief under Rev. Proc. 2013-30 is a safety net, not a planning tool).
 3. **Layer Phase 2 retirement modeling:** Evaluate a Solo 401(k) once W-2 compensation is set (`SALARY, not SHARE` rule under IRC §401(c)/§415).
