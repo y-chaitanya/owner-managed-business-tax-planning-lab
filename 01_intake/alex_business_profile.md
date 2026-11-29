@@ -4,7 +4,7 @@
 
 - **Client Name:** Alex Rivera (Fictional)
 - **Entity Name:** Rivera Consulting LLC (currently taxed as a Sole Proprietorship / Disregarded Entity)
-- **Industry / Activity:** Independent IT & Operations Management Consulting (Non-SSTB or SSTB sensitivity evaluated under IRC §199A)
+- **Industry / Activity:** Independent IT & Operations Management Consulting (SSTB vs. non-SSTB status flagged for review under IRC §199A; in all modeled scenarios taxable income is below the 2026 single threshold of $201,750, so SSTB status does not change the deduction here)
 - **Tax Year:** 2026
 - **Filing Status:** Single (no dependents assumed in baseline)
 - **State of Operation:** Evaluated initially on a **Federal-only baseline**, with state entity taxes/fees (e.g., California 1.5% / $800 minimum S-Corp franchise tax) flagged as a sensitivity variable.
