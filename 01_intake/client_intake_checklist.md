@@ -21,7 +21,7 @@
 
 ## 2. High-Priority Follow-Up Questions for Client Call
 
-1. **Service Classification (IRC §199A):** Does the consulting practice fall under a Specified Service Trade or Business (SSTB) such as consulting/law/accounting, or non-SSTB technical/IT engineering implementation? *(Critical if taxable income approaches the 2026 Single QBI phase-in range.)*
+1. **Service Classification (IRC §199A):** Does the consulting practice fall under a Specified Service Trade or Business (SSTB) such as consulting/law/accounting, or non-SSTB technical/IT engineering implementation? *(Not decisive in the current scenarios: modeled taxable income of about $98,600 to $113,000 is below the 2026 single threshold of $201,750, so the SSTB limits do not apply. It becomes critical if income approaches the phase-in range. The model does not test the phase-in rules.)*
 2. **Cash Flow & Distribution Needs:** How much cash does Alex need to withdraw personally each month vs. retain inside the business for working capital?
 3. **Reasonable Compensation Support:** What hours per week are spent on billable client delivery vs. administrative tasks, and what comparable market salaries apply in Alex's metro area?
 4. **Administrative Readiness:** Is Alex prepared to run formal W-2 payroll, pay quarterly payroll tax deposits, and file a separate Form 1120-S return?
