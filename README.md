@@ -20,7 +20,7 @@ This is a portfolio simulation, not a professional client engagement. No actual 
 
 ## 2. Business Scenario
 
-The project evaluates a fictional, owner-managed consulting business (Rivera Consulting LLC), first as a sole proprietorship (Schedule C baseline), and compares it against a wholly owned S corporation under two shareholder compensation scenarios.
+The project evaluates a fictional, owner-managed consulting business (Rivera Consulting LLC, owned by Alex Rivera), first as a sole proprietorship (Schedule C baseline), and compares it against a wholly owned S corporation under two shareholder compensation scenarios.
 
 **Initial modeling assumptions:**
 
